@@ -3,8 +3,8 @@ import "./Home.css";
 
 // Sample data: replace with your API data later
 const products = [
-  { id: 1, name: "Wireless headphones", category: "Electronics", price: 2499, icon: "🎧" },
-  { id: 2, name: "Smart watch", category: "Electronics", price: 3999, icon: "⌚" },
+  { id: 1, name: "Wireless headphones samsung", category: "Electronics", price: 2499, icon: "🎧" },
+  { id: 2, name: "Smart watches", category: "Electronics", price: 3999, icon: "⌚" },
   { id: 3, name: "Running shoesss", category: "Fashion", price: 1899, icon: "👟" },
   { id: 4, name: "Backpack", category: "Fashion", price: 1299, icon: "🎒" },
   { id: 5, name: "Coffee cup", category: "Home", price: 349, icon: "☕" },
